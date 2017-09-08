@@ -8,4 +8,4 @@ Creating Objects
 
 Fetching Objects
 
-[[Fetching ALL objects of a certain type]]
+[[Retrieving ALL objects of a certain Entity type]]
